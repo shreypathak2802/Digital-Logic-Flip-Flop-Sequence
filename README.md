@@ -4,6 +4,6 @@ Sequential logic circuit built on a breadboard with 74-series ICs. It combines D
 
 ![Breadboard build](breadboard.jpg)
 
-Demo video: [](https://youtu.be/owthBbYgjRM?si=-OZ5K3qG_4P-HH5S)
+Demo video:[Watch the demo video](https://youtu.be/owthBbYgjRM)
 
 Built by Shrey Pathak, Electrical Engineering, San José State University.
